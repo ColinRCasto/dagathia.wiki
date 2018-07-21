@@ -1,1 +1,1 @@
-# Welcome to the dagathia wiki!
+# Welcome to the Dagathia wiki!
